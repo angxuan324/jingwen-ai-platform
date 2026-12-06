@@ -27,9 +27,6 @@ Jingwen.org is a non-profit digital platform dedicated to making Buddhist script
 ### AI assistant
 ![Jingwen.org AI assistant](screenshots/ai-assistant.png)
 
-> Replace these three image files with genuine screenshots from the live website. Until then, GitHub will show broken image placeholders.
-
-## AI development direction
 
 The existing AI assistant provides a foundation for further experimentation. Planned areas include:
 

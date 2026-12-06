@@ -14,7 +14,7 @@ Jingwen.org is a non-profit digital platform dedicated to making Buddhist script
 - An AI assistant currently deployed on the website.
 - Ongoing development focused on accessibility, search, and user experience.
 
-> Add only verified, up-to-date figures for the number of scriptures, articles, and monthly users. Do not publish estimates as verified analytics.
+
 
 ## Product screenshots
 

@@ -7,14 +7,27 @@ Jingwen.org is a non-profit digital platform dedicated to making Buddhist script
 
 **Website:** https://jingwen.org
 
-## Current platform
+## Platform at a glance
 
 - A growing collection of Buddhist scriptures and educational articles.
 - Online scripture reading and browsing.
 - An AI assistant currently deployed on the website.
 - Ongoing development focused on accessibility, search, and user experience.
 
-> Project figures and feature descriptions should be updated to match the current live platform before publication.
+> Add only verified, up-to-date figures for the number of scriptures, articles, and monthly users. Do not publish estimates as verified analytics.
+
+## Product screenshots
+
+### Homepage
+![Jingwen.org homepage](screenshots/homepage.png)
+
+### Scripture library
+![Jingwen.org scripture library](screenshots/scripture-library.png)
+
+### AI assistant
+![Jingwen.org AI assistant](screenshots/ai-assistant.png)
+
+> Replace these three image files with genuine screenshots from the live website. Until then, GitHub will show broken image placeholders.
 
 ## AI development direction
 
